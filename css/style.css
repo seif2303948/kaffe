@@ -1,0 +1,636 @@
+
+:root{
+    --main-clr:#4d8b55;
+}
+#home nav {
+  background-color: transparent !important;
+  position: absolute;
+  top: 0; 
+  left: 0;
+  width: 100%; 
+  z-index: 999;
+}
+
+#home nav .container-fluid {
+    width: 65%;
+}
+#home nav .collapse.navbar-collapse{
+    justify-content: flex-end;
+}
+#home nav .container-fluid ul li{
+    margin-right: 22px;
+    position: relative;
+    overflow: hidden;
+    border-radius: 10px;
+}
+#home nav .container-fluid ul li .bef{
+    position: absolute;
+    width: 100%;
+    height: calc(100%/2.8);
+    background-color: var(--main-clr);
+    transform: translate(101%, 0%);
+    border: none;
+    transition-duration: 0.5s;
+    z-index: -1;
+}
+#home nav .container-fluid ul li .bef.s{
+    transform: translate(101%, 200%);
+    border: none;
+    transition-duration: 0.5s;
+    height: calc(100%/2.8);
+    z-index: -1;
+}
+#home nav .container-fluid ul li .aft{
+    position: absolute;
+    width: 100%;
+    height: calc(100%/2.8);
+    background-color: var(--main-clr);
+    transform: translate(-101%,100%);
+    border: none;
+    transition-duration: 0.5s;
+    z-index: -1;
+}
+#home nav .container-fluid ul li span{
+    position: relative;
+    z-index: 5;
+}
+#home nav .container-fluid ul li:hover .bef{
+    transform: translate(0%, 0%);
+}
+#home nav .container-fluid ul li:hover .bef.s{
+    transform: translate(0%, 200%);
+}
+#home nav .container-fluid ul li:hover .aft{
+    transform: translate(0%,100%);
+}
+#home nav .container-fluid ul li a{
+    color: #fff;
+    font-family: "Oswald", sans-serif;
+}
+
+
+
+
+.carousel-indicators [data-bs-target]{
+    border-radius: 100%;
+    width: 10px;
+    height: 10px;
+    margin-right: 10px;
+    background-color: var(--main-clr);
+}
+.carousel-inner .carousel-item{
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+.carousel-inner .carousel-item:nth-of-type(1){
+    background-image: url("../img/banner1-a2f56ce7.jpg");
+}
+.carousel-inner .carousel-item:nth-of-type(2){
+    background-image: url("../img/banner2-d06af301.jpg");
+}
+.carousel-inner .carousel-item:nth-of-type(3){
+    background-image: url("../img/banner3-9419d6ac.jpg");
+}
+.carousel-inner .carousel-item:nth-of-type(4){
+    background-image: url("../img/banner4-dc772093.jpg");
+}
+
+.carousel-inner .carousel-item::before{
+    content: "";
+    display: block;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.6);
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+.carousel-inner .carousel-item {
+  height: calc(100vh - 70px); 
+}
+
+
+.carousel-inner .carousel-item .container{
+    display: flex;
+    align-items: center;
+    position: relative;
+    height: 100vh;
+    width: 80%;
+    
+}
+.carousel-inner .carousel-item .container .carousel-caption{
+    position: initial;
+    text-align: left;
+
+}
+.carousel-inner h1{
+    color: var(--main-clr);
+    position: relative;
+    
+}
+.carousel-inner .carousel-item .container .carousel-caption p{
+    letter-spacing: 1.5px;
+    margin: 30px 0px;
+    font-family: "Oswald", sans-serif;
+}
+.carousel-inner .carousel-item .container .carousel-caption .tra{
+    display: inline-block;
+    position: relative;
+    overflow: hidden;
+    border-radius: 10px;
+    margin-right: 5px;
+    margin-top: 10px;
+}
+.carousel-inner .carousel-item .container .carousel-caption .tra::before {
+    content: "";
+    position: absolute;
+    display: inline-block;
+    width: 130px;
+    height: 55px;
+    background-color: var(--main-clr);
+    transform: translateX(-100%);
+    clip-path: polygon(100% 0%, 70% 50%, 100% 100%, 0 100%, 0% 50%, 0 0);
+    transition-duration: 1s;
+}
+.carousel-inner button{
+    border: 2px solid var(--main-clr);
+    color: var(--main-clr);
+    background-color: inherit;
+    padding: 10px;
+    border-radius: 10px;
+    letter-spacing: 1px;
+    font-family: "Oswald", sans-serif;
+}
+.carousel-inner .carousel-item .container .carousel-caption .tra::after {
+    content: "";
+    position: absolute;
+    display: inline-block;
+    width: 130px;
+    height: 55px;
+    background-color: var(--main-clr);
+    clip-path: polygon(100% 0%, 100% 49%, 100% 100%, 0 100%, 30% 50%, 0 0);
+    transition-duration: 1s;
+    z-index: -1;
+    
+}
+
+.carousel-inner .carousel-item .container .carousel-caption .tra:hover::before {
+  transform: translateX(0%);
+}
+.carousel-inner .carousel-item .container .carousel-caption .tra button span{
+  z-index: 3;
+  transition-duration: 1s;
+}
+.carousel-inner .carousel-item .container .carousel-caption .tra:hover button span{
+  color: #fff;
+  z-index: 3;
+}
+.carousel-inner .carousel-item .container .carousel-caption .tra:hover::after {
+  transform: translateX(-100%);
+  z-index: -1;
+}
+
+
+.carousel-inner .carousel-item .container .carousel-caption >* {
+    transform: translateY(-30%);
+    opacity: 0;
+}
+.carousel-inner .carousel-item .container .carousel-caption button {
+    transform: translateY(-30%);
+    opacity: 0;
+}
+
+
+.carousel-inner .carousel-item .container .carousel-caption h1 {
+    transition-duration: 1s;
+}
+.carousel-inner .carousel-item .container .carousel-caption p {
+    transition-duration: 1s;
+    transition-delay: 0.2s;
+}
+.carousel-inner .carousel-item .container .carousel-caption button {
+    transition-duration: 1s;
+    transition-delay: 0.4s;
+}
+
+
+.carousel-inner .carousel-item.active .container .carousel-caption >* {
+    transform: translateY(0%);
+    opacity: 1;
+}
+.carousel-inner .carousel-item.active .container .carousel-caption button {
+    transform: translateY(0%);
+    opacity: 1;
+}
+
+
+
+
+
+
+#about{
+    background-image: url("../img/leaves_pattern-469e0d34.png");
+    background-position: center;
+    background-repeat: repeat;
+    background-color: var(--main-clr);
+}
+#about .container-1{
+    display: flex;
+    justify-content: center;
+    margin: auto;
+    width: 75%;
+}
+
+#about .container-1 .part-1 {
+    display: flex;
+    /* align-items: center; */
+    justify-content: center;
+}
+#about .container-1 .part-1 div{
+    width: 80%; 
+    color: #fff;   
+}
+#about .container-1 .part-1 div .button-div{
+    position: relative;
+    display: inline-block;
+    border-radius: 10px;
+    width: auto;
+    overflow: hidden;
+}
+#about .container-1 .part-1 div .button-div::before{
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 50%;
+    background-color: #fff;
+    transform: translate(0%,-100%);
+    transition-duration: 0.5s;
+}
+#about .container-1 .part-1 div button{
+    color: #fff;
+    background-color: transparent;
+    border: 1px solid #fff;
+    border-radius: 10px;
+    padding: 10px;
+}
+#about .container-1 .part-1 div .button-div button span{
+    position: relative;
+    z-index: 3;
+    font-size: 20px;
+    letter-spacing: 2px;
+    font-family: "Oswald", sans-serif;
+}
+
+#about .container-1 .part-1 div .button-div::after{
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 50%;
+    background-color: #fff;
+    transform: translate(-100%,200%);
+    transition-duration: 0.5s;
+}
+#about .container-1 .part-1 div .button-div:hover:before{
+    transform: translate(0%,0%);
+}
+#about .container-1 .part-1 div .button-div:hover button span{
+    color: var(--main-clr);
+}
+#about .container-1 .part-1 div .button-div:hover::after{
+    transform: translate(-100%,100%);
+}
+#about .container-1 .part-2{
+    display: flex;
+}
+#about .container-1 .part-2 .card{
+    height: 400px;
+    width: 250px;
+    border-radius: 10px;
+    margin-right: 50px;
+    border: none;
+    position: relative;
+    overflow: hidden;
+    background-color: transparent;
+}
+#about .container-1 .part-2 .card img{
+    height: 100%;
+}
+#about .container-1 .part-2 .card .front-img{
+    transition-duration: 1.5s;
+    backface-visibility: hidden;
+    position: absolute;
+}
+#about .container-1 .part-2 .card:hover .front-img{
+    transform: rotateY(180deg);
+}
+#about .container-1 .part-2 .card .back-img{
+    height: 180px;
+}
+#about .container-1 .part-2 .card .back-div{
+    height: 100%;
+    text-align: center;
+    color: #fff;
+    background-color: #404042;
+    transform: rotateY(180deg);
+    backface-visibility: hidden;
+    transition-duration: 1.5s;
+}
+#about .container-1 .part-2 .card:hover .back-div{
+    transform: rotateY(0deg);
+}
+#about .container-1 .part-2 .card .back-div p{
+    font-family: "Oswald", sans-serif;
+    font-size: 15px;
+}
+#about .container-1 .part-2 .card .back-div button{
+    border: 1px solid #fff;
+    border-radius: 20px;
+    color: #fff;
+    background-color: transparent;
+    padding: 10px 5px;
+    transition-duration: 0.5s;
+}
+#about .container-1 .part-2 .card .back-div .button-1:hover{
+    background-color: #fff;
+    color: #404042;
+}
+#about .container-1 .part-2 .card .back-div .button-2:hover{
+    background-color: #fff;
+    color: #87744a;
+}
+#about .container-1 .part-2 .card .back-div .button-3:hover{
+    background-color: #fff;
+    color: #6d1f37;
+}
+#about .container-1 .part-2 .card .back-div button i{
+    
+    transition-duration: 0.5s;
+}
+#about .container-1 .part-2 .card .back-div button:hover i{
+    margin-left: 5px;
+}
+
+
+#services{
+    background-image: url("../img/beans_bg-aaa84446.jpg");
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+    position: relative;
+}
+#services::before{
+    content: "";
+    display: block;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+#services .head{
+    text-align: center;
+    color: #fff;
+    margin: auto;
+    width: 10%;
+    position: relative;
+    z-index: 1;
+    margin-bottom: 10px;
+}
+
+#services .head img{
+    height: 10%;
+}
+#services .container-2{
+    display: flex;
+    justify-content: center;
+    margin: auto;
+    width: 80%;
+}
+#services .container-2-part-2{
+    width: 30%;
+    height: 90%;
+    position: relative;
+    margin-bottom: 20px;
+    z-index: 1;
+}
+
+
+#services .container-2-part-2 img{
+    animation-name: float;
+    animation-duration: 3s;
+    animation-timing-function: ease-in-out;
+    animation-iteration-count: infinite;
+}
+#services .container-2-part-1,
+#services .container-2-part-3{
+    display: flex;
+    flex-direction: column;
+    color: #fff;
+    position: relative;
+    z-index: 1;
+    margin: 0;
+    width: 30%;
+}
+#services .container-2-part-1 .blocks,
+#services .container-2-part-3 .blocks{
+    display: flex;
+}
+#services .container-2-part-1 .blocks,
+#services .container-2-part-2 .blocks,
+#services .container-2-part-3 .blocks{
+    width: 90%;
+    margin: 30px 0px;
+}
+#services .container-2-part-1 .blocks .txt,
+#services .container-2-part-2 .blocks .txt,
+#services .container-2-part-3 .blocks .txt{
+    font-family: "Oswald", sans-serif;
+    font-size: 15px;
+    font-weight: 300;
+}
+
+#services .container-2-part-1 .blocks i,
+#services .container-2-part-2 .blocks i,
+#services .container-2-part-3 .blocks i{
+    font-size: 40px;
+    color: var(--main-clr);
+}
+
+
+
+
+#menu{
+    background-image: url("../img/leaves_pattern-469e0d34.png");
+    background-position: center;
+    background-repeat: repeat;
+    background-color: var(--main-clr);
+}
+#menu .head{
+    text-align: center;
+    color: #fff;
+    margin: auto;
+    width: 10%;
+    position: relative;
+    z-index: 1;
+    margin-bottom: 10px;
+}
+
+#menu .head img{
+    height: 10%;
+}
+#menu .nav.nav-pills.mb-3{
+    justify-content: center;
+}
+#menu .nav-link:hover, #menu .nav-link.active{
+    color: #fff;
+    background-color: #fff;
+    transition-duration: 0.5s;
+    color: var(--main-clr);
+}
+#menu .nav-link {
+    color: #fff;
+    background-color: transparent;
+}
+#menu .nav-link:focus {
+    color: var(--main-clr);
+    background-color: #fff;
+}
+
+#menu .col{
+    padding: 15px;
+    background-color: transparent;
+}
+
+#menu .col .card-img{
+    overflow: hidden;
+    position: relative;
+    border-radius: 10px;
+    transform: scale(0);
+    transform-origin: center;
+    transition: transform 1s ease-in-out;
+}
+#menu .tab-pane.fade.show.active .col .card-img{
+   transform: scale(1);
+}
+#menu .col img{
+    border-radius: 10px;
+    transition-duration: 0.5s;
+}
+#menu .col .name,
+#menu .col .price{
+    position: absolute !important;
+    color: #fff;
+    background-image: url("../img/leaves_pattern-469e0d34.png");
+    background-position: center;
+    background-repeat: repeat;
+    background-color: var(--main-clr);
+    position: relative;
+    border-top-right-radius: 5px;
+    padding: 5px 15px;
+    transform: translateX(-100%);
+    transition-duration: 0.5s;
+    z-index: 3;
+    
+}
+#menu .col .name{
+    font-family: "Sansita Swashed", system-ui;
+    top: 20px;
+}
+#menu .col .price{
+    top: 80%;
+}
+#menu .col .card-img:hover img{
+    transform: scale(1.2);
+}
+#menu .col .card-img:hover .name,
+#menu .col .card-img:hover .price{
+    transform: translateX(0%);
+}
+
+
+
+#beans{
+    background-image: url("../img/ice_drinks_bg-a22d2b06.jpg");
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+    position: relative;
+    text-align: center;
+}
+#beans::before{
+    content: "";
+    display: block;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.6);
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+#beans h1{
+    font-size: 80px;
+    color: var(--main-clr);
+    text-shadow: 3px 3px 1px rgba(0, 0, 0, 0.4);
+    position: relative;
+    z-index: 1;
+}
+#beans h2{
+    font-size: 60px;
+    color: #fff;
+    position: relative;
+    z-index: 1;
+}
+#beans i{
+    font-size: 80px;
+    color: #fff;
+    position: relative;
+    z-index: 1;
+}
+
+
+
+#book{
+    background-image: url("../img/black-bg-a502b375.png");
+    background-position: center;
+    background-size: cover;
+    
+}
+#book .head{
+    text-align: center;
+    color: #fff;
+    margin: auto;
+    width: 10%;
+    position: relative;
+    z-index: 1;
+    margin-bottom: 10px;
+}
+#book .head img{
+    height: 10%;
+}
+#book h4{
+    color: #fff;
+    text-align: center;
+}
+#book .container-3{
+    display: flex;
+    justify-content: space-between;
+    width: 70%;
+    margin: auto;
+}
+#book .container-3 .img-div{
+    width: 700px;
+}
+
+#book .container-3 .input{
+   width: 35%;
+}
+#book .container-3 form{
+    display: flex;
+    flex-direction: column;
+    max-width: 700px;
+}
+#book .container-3 form input{
+    width: 100%;
+}

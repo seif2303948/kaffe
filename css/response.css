@@ -1,0 +1,152 @@
+@media (max-width: 1300px) {
+    #home nav .container-fluid {
+    width: 75%;
+}
+.navbar-toggler {
+    box-shadow: none;
+    color: #fff;
+    border: 2px solid #fff;
+    width: 50px;
+    height: 50px;
+}
+.navbar-toggler:focus{
+    box-shadow: none ;
+    background-color: #fff;
+    border:2px solid #4d8b55 ;
+    color: #4d8b55;
+}
+.navbar-toggler span{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.navbar-nav {
+    background-color: #000;
+}
+#home nav .container-fluid ul li {
+    position: relative;
+    overflow: hidden;
+    border-radius: 10px;
+    text-align: center;
+    margin: 0;
+}
+#home nav .container-fluid ul li .bef{
+    position: absolute;
+    width: 100%;
+    height: 36%;
+    background-color: var(--main-clr);
+    transform: translate(101%, 0%);
+    border: none;
+    transition-duration: 0.5s;
+    z-index: 0;
+}
+#home nav .container-fluid ul li .bef.s{
+    transform: translate(101%, 200%);
+    border: none;
+    transition-duration: 0.5s;
+    z-index: 0;
+}
+#home nav .container-fluid ul li .aft{
+    position: absolute;
+    width: 100%;
+    height: 36%;
+    background-color: var(--main-clr);
+    transform: translate(-101%,100%);
+    border: none;
+    transition-duration: 0.5s;
+    z-index: 0;
+}
+#about .container-1 {
+    display: block;
+}
+#about .container-1 .part-2 {
+    display: block;
+}
+#about .container-1 .part-2 .card {
+    height: 400px;
+    width: 250px;
+    border-radius: 10px;
+    margin:15px auto;
+    border: none;
+    position: relative;
+    overflow: hidden;
+    background-color: transparent;
+}
+#services .container-2 {
+    display: block;
+}
+#services .container-2-part-1 .blocks,
+#services .container-2-part-2 .blocks,
+#services .container-2-part-3 .blocks{
+    width: 90%;
+    margin: 20px auto;
+}
+#services .container-2-part-1, #services .container-2-part-3 {
+    display: flex;
+    flex-direction: column;
+    color: #fff;
+    position: relative;
+    z-index: 1;
+    margin: 0;
+    width: 100%;
+}
+#services .container-2-part-2 {
+    width: 100%;
+    margin: auto;
+    height: 90%;
+    position: relative;
+    z-index: 1;
+    margin-bottom: 50px;
+}
+#services .head {
+    text-align: center;
+    color: #fff;
+    margin: auto;
+    width: 30%;
+    position: relative;
+    z-index: 1;
+    margin-bottom: 10px;
+}
+}
+
+@media (min-width: 371px) and (max-width: 1300px) {
+    
+}
+
+@media (min-width: 577px) and (max-width: 1300px) {
+    
+}
+
+@media (min-width: 769px) and (max-width: 1300px) {
+    #about .container-1 .part-2 .card {
+    height: 600px;
+    width: 375px;
+    border-radius: 10px;
+    margin:15px auto;
+    border: none;
+    position: relative;
+    overflow: hidden;
+    background-color: transparent;
+}
+#about .container-1 .part-2 .card .back-img {
+    height: 250px;
+}
+#services .container-2-part-2 {
+    width: 70%;
+    margin: auto;
+    height: 90%;
+    position: relative;
+    z-index: 1;
+    margin-bottom: 50px;
+}
+}
+
+@media (min-width: 993px) and (max-width: 1300px) {
+    .navbar-nav {
+    background-color: initial;
+}
+}
+
+@media (min-width: 1181px) and (max-width: 1300px) {
+    
+}
