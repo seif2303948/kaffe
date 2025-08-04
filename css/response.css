@@ -59,14 +59,30 @@
 #about .container-1 {
     display: block;
 }
+#about .container-1 .part-1 {
+    width: 100%;
+    margin: auto;
+}
 #about .container-1 .part-2 {
     display: block;
 }
+#about .container-1 .part-2 .col-sm-6 {
+    flex: 0 0 auto;
+    width: 255px;
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+}
+.col-sm-12 {
+    flex: 0 0 auto;
+    width: 255px;
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+}
 #about .container-1 .part-2 .card {
-    height: 400px;
-    width: 250px;
+    height: 100%;
+    width: 100%;
     border-radius: 10px;
-    margin:15px auto;
+    margin: auto;
     border: none;
     position: relative;
     overflow: hidden;
@@ -98,6 +114,49 @@
     z-index: 1;
     margin-bottom: 50px;
 }
+#book .head, 
+#menu .head, 
+#services .head {
+    text-align: center;
+    color: #fff;
+    margin: auto;
+    width: 40%;
+    position: relative;
+    z-index: 1;
+    margin-bottom: 10px;
+}
+#beans h1{
+    font-size: 40px;
+    color: var(--main-clr);
+    text-shadow: 3px 3px 1px rgba(0, 0, 0, 0.4);
+    position: relative;
+    z-index: 1;
+}
+#beans h2{
+    font-size: 35px;
+    color: #fff;
+    position: relative;
+    z-index: 1;
+}
+#book .container-3 .img-div,
+#book .container-3 .img-div img {
+    display: none;
+}
+#book .container-3 .input {
+    width: 100%;
+}
+}
+
+
+
+
+@media (min-width: 371px) and (max-width: 1300px) {
+    
+}
+
+@media (min-width: 577px) and (max-width: 1300px) {
+#book .head, 
+#menu .head, 
 #services .head {
     text-align: center;
     color: #fff;
@@ -109,27 +168,16 @@
 }
 }
 
-@media (min-width: 371px) and (max-width: 1300px) {
-    
-}
-
-@media (min-width: 577px) and (max-width: 1300px) {
-    
-}
-
 @media (min-width: 769px) and (max-width: 1300px) {
     #about .container-1 .part-2 .card {
-    height: 600px;
-    width: 375px;
+   /*  height: 600px;
+    width: 375px; */
     border-radius: 10px;
-    margin:15px auto;
+    margin: auto;
     border: none;
     position: relative;
     overflow: hidden;
     background-color: transparent;
-}
-#about .container-1 .part-2 .card .back-img {
-    height: 250px;
 }
 #services .container-2-part-2 {
     width: 70%;
@@ -139,9 +187,21 @@
     z-index: 1;
     margin-bottom: 50px;
 }
+#book .head, 
+#menu .head, 
+#services .head {
+    text-align: center;
+    color: #fff;
+    margin: auto;
+    width: 25%;
+    position: relative;
+    z-index: 1;
+    margin-bottom: 10px;
+}
 }
 
 @media (min-width: 993px) and (max-width: 1300px) {
+
     .navbar-nav {
     background-color: initial;
 }
