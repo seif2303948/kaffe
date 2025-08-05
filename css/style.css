@@ -622,11 +622,11 @@
 #beans i:hover{
     color: var(--main-clr);
 }
-/* #beans .modal-dialog-centered{
-    max-width: none;
+#beans .modal-dialog{
     width: 50%;
-    height: 30%;
-} */
+    max-width: none;
+    margin: auto;
+}
 #beans .modal-content{
     border: none;
     background-color: transparent;

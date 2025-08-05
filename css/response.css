@@ -145,6 +145,11 @@
 #book .container-3 .input {
     width: 100%;
 }
+#beans .modal-dialog{
+    width: 70%;
+    max-width: none;
+    margin: auto;
+}
 }
 
 
@@ -204,6 +209,11 @@
 
     .navbar-nav {
     background-color: initial;
+}
+#beans .modal-dialog{
+    width: 50%;
+    max-width: none;
+    margin: auto;
 }
 }
 
